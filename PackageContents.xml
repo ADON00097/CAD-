@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" Name="DDBatch" AppVersion="3.0.0" Description="DDBatch 2024" ProductCode="{D81A236F-E184-4909-8F98-9B06C9DD3C61}" UpgradeCode="{DA4DC997-C963-4179-A831-6B6621C799D1}" Author="DDBatch">
+ <CompanyDetails Name="DDBatch"/>
+ <Components>
+  <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.3" SeriesMax="R24.3"/>
+  <ComponentEntry AppName="DDBatch" Version="3.0.0" AppType=".Net" ModuleName="./Contents/Win64/DDBatch.dll" LoadOnCommandInvocation="True" LoadOnAutoCADStartup="False">
+   <Commands GroupName="DDBatch2024">
+    <Command Global="PLJTK" Local="PLJTK"/><Command Global="PLJTKSET" Local="PLJTKSET"/><Command Global="PLJTKCHECK" Local="PLJTKCHECK"/></Commands>
+  </ComponentEntry>
+ </Components>
+</ApplicationPackage>
+
+
+
+
+
